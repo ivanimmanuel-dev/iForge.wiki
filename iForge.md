@@ -1,5 +1,3 @@
-# iForge
-
 A CLI tool that automates your Linux dev environment setup for Debian/Ubuntu (apt) and Arch-based (pacman) systems using profiles and dry-run mode.
 
 ## Features
