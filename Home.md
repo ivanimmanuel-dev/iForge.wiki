@@ -1,3 +1,7 @@
+Welcome to the iForge wiki! Here you'll find everything you need to install, configure, and troubleshoot your CLI tool.
+
+#iForge
+
 A CLI tool that automates your Linux dev environment setup for Debian/Ubuntu (apt) and Arch-based (pacman) systems using profiles and dry-run mode.
 
 ## Features
